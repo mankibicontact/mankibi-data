@@ -1,0 +1,4 @@
+[
+  { "id": "france", "name": "France", "pbf": "https://download.geofabrik.de/europe/france-latest.osm.pbf", "poly": "https://download.geofabrik.de/europe/france.poly" },
+  { "id": "morocco", "name": "Morocco", "pbf": "https://download.geofabrik.de/africa/morocco-latest.osm.pbf", "poly": "https://download.geofabrik.de/africa/morocco.poly" }
+]

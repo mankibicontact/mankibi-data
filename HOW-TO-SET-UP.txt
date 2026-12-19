@@ -1,0 +1,28 @@
+MANKIBI LIMIT TILES: SETTING UP THE PUBLIC REPOSITORY mankibi-data
+(about 10 minutes of clicks, then GitHub does the work every night)
+
+1. On github.com, signed in as mankibicontact: "New repository".
+   Name: mankibi-data. Visibility: Public. Tick "Add a README file". Create.
+
+2. Upload the files (button "Add file" > "Upload files"):
+   drag the folder "build" (3 files: areas.json, build_tiles.py, index.html) and README.md
+   (replace the README GitHub made). Commit.
+
+3. The workflow file (drag-and-drop skips folders starting with a dot):
+   "Add file" > "Create new file". In the name box type exactly:
+       .github/workflows/tiles.yml
+   Paste the whole content of the file tiles.yml from this package. Commit.
+
+4. Settings > Pages > "Build and deployment" > Source: choose "GitHub Actions".
+
+5. Actions tab > "Build limit tiles" (left) > "Run workflow" > Run.
+   The first run takes about 20 to 40 minutes (France is a 4.5 GB download).
+   When it is green, open https://mankibicontact.github.io/mankibi-data/manifest.json
+   If it shows text starting with {"v":1, the tiles are online.
+   The last line of the "Build the tiles" step gives the total size: send it to me,
+   it tells whether Canada and the United States can be added.
+
+6. Only then, upload the app update (mankibi-update-0.14.0.zip) to the mankibi repository
+   as usual. Before step 5 is green, the app simply keeps using Overpass.
+
+After that, the tiles rebuild by themselves every night at 03:17 Paris time (02:17 UTC).

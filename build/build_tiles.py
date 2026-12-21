@@ -139,7 +139,9 @@ def fetch(url, dest):
     if os.path.exists(url):  # a local file, for tests
         return url
     print(f'  download {url}', flush=True)
-    subprocess.run(['curl', '-fsSL', '--retry', '3', '-o', dest, url], check=True)
+    # Geofabrik sometimes refuses or drops a download for a while: retry any error, two minutes apart, for up to an hour.
+    subprocess.run(['curl', '-fsSL', '--connect-timeout', '30', '--retry', '30', '--retry-all-errors', '--retry-delay', '120',
+                    '--retry-max-time', '3600', '-o', dest, url], check=True)
     return dest
 
 

@@ -1,9 +1,9 @@
-# Every night: rebuild the limit tiles from fresh OpenStreetMap extracts and publish them on GitHub Pages.
+# Every Monday night: rebuild the limit tiles from fresh OpenStreetMap extracts and publish them on GitHub Pages.
 # Run it by hand from the Actions tab ("Build limit tiles", "Run workflow") after any change.
 name: Build limit tiles
 on:
   schedule:
-    - cron: '17 2 * * *'
+    - cron: '17 2 * * 1'
   workflow_dispatch:
 permissions:
   contents: read

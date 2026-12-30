@@ -8,4 +8,4 @@ Open tiles of the OpenStreetMap data that can stop a heavy or oversized vehicle,
 
 To add a country, add its Geofabrik extract and `.poly` boundary to `build/areas.json`.
 
-Data © OpenStreetMap contributors, ODbL 1.0. Code by Mehdi Houjami, MPL-2.0.
+Data © OpenStreetMap contributors, ODbL 1.0. Code by Mankibi, MPL-2.0.
